@@ -1,4 +1,4 @@
-FROM node:24.22-alpine
+FROM node:24.24-alpine
 
 WORKDIR /src/worker
 
